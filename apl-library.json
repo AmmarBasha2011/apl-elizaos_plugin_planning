@@ -1,0 +1,20 @@
+{
+  "name": "elizaos_plugin_planning",
+  "package": "elizaos-plugin-planning",
+  "version": "1.0.0",
+  "title": "مكتبة elizaos_plugin_planning — مكتبة elizaos_plugin_planning للغة APL للغة APL",
+  "description": "مكتبة elizaos_plugin_planning للغة APL. كلمات عربية للغة APL تلف حزمة elizaos_plugin_planning.",
+  "entry": "elizaos_plugin_planning_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elizaos-plugin-planning"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elizaos_plugin_planning"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elizaos_plugin_planning"
+}
